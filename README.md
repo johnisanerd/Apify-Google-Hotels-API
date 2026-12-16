@@ -239,6 +239,14 @@ A real result for `hotels in Paris` (one item per page; the `properties` array i
 
 Available as an n8n community node, **[n8n-nodes-google-hotels-api](https://www.npmjs.com/package/n8n-nodes-google-hotels-api)**. In n8n: Settings, Community Nodes, install `n8n-nodes-google-hotels-api`, then use it in any workflow (it also works as an AI Agent tool). Version 0.2.0 adds Get Autocomplete Suggestions, Get Photos, and Get Reviews operations.
 
+<!-- one-click-install:start -->
+## One-click install
+
+Add the Google Hotels API to your editor as an MCP server in one click. Each button carries only the server URL; your client opens Apify's sign-in on first use, so no token goes in the link.
+
+[![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=google-hotels-search-scraper&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20vP3Rvb2xzPWFjdG9ycyxkb2NzLGpvaG52Yy9nb29nbGUtaG90ZWxzLXNlYXJjaC1zY3JhcGVyIn0%3D) [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=google-hotels-search-scraper&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Dactors%2Cdocs%2Cjohnvc%2Fgoogle-hotels-search-scraper%22%7D) [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=google-hotels-search-scraper&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Dactors%2Cdocs%2Cjohnvc%2Fgoogle-hotels-search-scraper%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D) [![Add to Replit](https://replit.com/badge?caption=Add%20to%20Replit)](https://replit.com/integrations?mcp=eyJkaXNwbGF5TmFtZSI6Ikdvb2dsZSBIb3RlbHMgQVBJIiwiYmFzZVVybCI6Imh0dHBzOi8vbWNwLmFwaWZ5LmNvbS8%2FdG9vbHM9YWN0b3JzLGRvY3Msam9obnZjL2dvb2dsZS1ob3RlbHMtc2VhcmNoLXNjcmFwZXIifQ%3D%3D)
+<!-- one-click-install:end -->
+
 ## Use as an MCP tool
 
 You can load the Google Hotels API as an MCP tool so assistants call it for you. The MCP server URL preloads just this one Actor:
